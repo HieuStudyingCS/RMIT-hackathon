@@ -104,7 +104,10 @@ The visible implementation combines several choices that directly support multil
 
 The original notebook does not include recorded numeric out-of-fold metrics or the exact final class-scale values in cell outputs, because its code cells have not been executed in this session. The reported leaderboard score and position above are the results documented in the notebook's Markdown content.
 
-## 11. License
+## 11. Tech Stacks
+Python + PyTorch + XLM-RoBERTa base + scikit-learn + pandas + NumPy + Google Colab.
+
+## 12. License
 
 The source code of this project is released under the [MIT License](LICENSE).
 
@@ -112,7 +115,7 @@ All documentation, articles, and images (Content) are licensed under the [Creati
 
 This means you are free to share and adapt the material, provided that you **give appropriate credit** and **do not use the material for commercial purposes**.
 
-## 12. Contact
+## 13. Contact
 
 - **GitHub:** [HieuStudyingCS](https://github.com/HieuStudyingCS)
 - **LinkedIn:** [1lth](https://www.linkedin.com/in/1lth/)
